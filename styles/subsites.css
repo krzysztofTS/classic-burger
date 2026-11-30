@@ -6,11 +6,12 @@
 
 .subsites > a {
   height: 100%;
-  font-weight: bold;
   color: var(--text-color);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
+  font-size: 1.25rem;
+  font-weight: 600;
 }
 
 .subsites > a:nth-child(2) {

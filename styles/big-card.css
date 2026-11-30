@@ -1,7 +1,6 @@
 main > article {
   border: 2px solid var(--big-card-border-color);
   border-radius: var(--rounding-big-card);
-  background-color: var(--big-car-background-color);
   padding: 10px;
   flex-grow: 2;
   margin-top: 20px;
@@ -14,22 +13,22 @@ main > article > div {
   justify-content: space-between;
 }
 
-main > article > div > div > button {
+main > article > div:first-child > div > button {
   background-color: transparent;
   border: none;
   width: 10px;
 }
 
-main > article > div > div > button:first-child > span {
+main > article > div:first-child > div > button:first-child > span {
   color: var(--carrousel-active-color);
   font-size: 20px;
 }
 
-main > article > div > div > button > span {
+main > article > div:first-child > div > button > span {
   color: var(--carrousel-not-active-color);
 }
 
-main > article > div > div:last-child {
+main > article > div:first-child > div:last-child {
   border: 2px solid var(--big-card-border-color);
   border-radius: 50%;
   flex-direction: column;
@@ -37,8 +36,12 @@ main > article > div > div:last-child {
   height: 50px;
 }
 
-main > article > div > div:last-child > span:last-child {
-  color: var(--big-card-kcal-color);
+main > article > div:first-child > div:last-child > span {
+  font-weight: bold;
+}
+
+main > article > div:first-child > div:last-child > span:last-child {
+  color: #7f7f7f;
 }
 
 main > article > img {
@@ -49,4 +52,93 @@ main > article > span:nth-child(3) {
   color: var(--text-color);
   font-weight: 600;
   font-size: 2.75rem;
+}
+
+main > article > ul {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+main > article > ul > li {
+  border: 1px solid var(--big-card-border-color);
+  border-radius: var(--rounding-chips);
+  padding: 6px;
+  width: auto;
+}
+
+main > article > ul > li > span,
+main > article > span {
+  font-size: 1.3rem;
+  color: var(--big-card-text-color);
+  line-height: 1.7;
+}
+
+main > article > ul > li > span:last-child {
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+@media (min-width: 769px) {
+  main > article > ul > li > span,
+  main > article > span {
+    font-size: 0.9375rem;
+  }
+}
+
+main > article > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+main > article > div:last-child > div {
+  background-color: var(--counter-big-card);
+  flex-grow: 1;
+  border-radius: var(--rounding-chips);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+}
+
+main > article > div:last-child > div > button {
+  border: none;
+  background-color: transparent;
+}
+
+main > article > div:last-child > div > button > span {
+  font-size: 1.875rem;
+  font-weight: bold;
+}
+
+main > article > div:last-child > div > button:last-child > span {
+  color: var(--cart-text-color);
+}
+
+main > article > div:last-child > span {
+  flex-grow: 4;
+  display: flex;
+  justify-content: flex-end;
+  font-size: 1.875rem;
+  font-weight: 700;
+  height: 40px;
+  align-items: center;
+}
+
+main > article > div:last-child > button {
+  border: none;
+  background-color: var(--cart-background-color);
+  flex: 1 1 100%;
+  border-radius: var(--rounding-buttons);
+  margin-top: 10px;
+  height: 40px;
+}
+
+main > article > div:last-child > button > span {
+  color: var(--cart-text-color);
+}
+
+main > article > div:last-child > button > img {
+  width: 30px;
+  height: 30px;
 }
