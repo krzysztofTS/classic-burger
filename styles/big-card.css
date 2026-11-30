@@ -1,0 +1,52 @@
+main > article {
+  border: 2px solid var(--big-card-border-color);
+  border-radius: var(--rounding-big-card);
+  background-color: var(--big-car-background-color);
+  padding: 10px;
+  flex-grow: 2;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+main > article > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+main > article > div > div > button {
+  background-color: transparent;
+  border: none;
+  width: 10px;
+}
+
+main > article > div > div > button:first-child > span {
+  color: var(--carrousel-active-color);
+  font-size: 20px;
+}
+
+main > article > div > div > button > span {
+  color: var(--carrousel-not-active-color);
+}
+
+main > article > div > div:last-child {
+  border: 2px solid var(--big-card-border-color);
+  border-radius: 50%;
+  flex-direction: column;
+  width: 50px;
+  height: 50px;
+}
+
+main > article > div > div:last-child > span:last-child {
+  color: var(--big-card-kcal-color);
+}
+
+main > article > img {
+  margin-block: 20px;
+}
+
+main > article > span:nth-child(3) {
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 2.75rem;
+}

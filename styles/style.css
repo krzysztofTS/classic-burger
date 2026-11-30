@@ -1,5 +1,6 @@
 .search-nav > button,
-.acount > a {
+.acount > a,
+main > article > div > div:last-child {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -15,10 +16,23 @@ body {
   padding: 10px;
 }
 
+html {
+  font-size: 12.5px;
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+  html {
+    font-size: 16px;
+  }
+}
+
 :root {
   --text-color: #1a1a1a;
   --big-card-text-color: #5e5e5e;
   --big-card-background-color: #e8e8e8;
+  --big-card-border-color: #e8e8e8;
+  --big-card-kcal-color: #7f7f7f;
   --smal-card-text-color: #6b6b6b;
   --small-card-backgound-color: #f6f6f6;
   --subsite-selected-color: #15803d;
@@ -38,4 +52,5 @@ body {
   --rounding-buttons: 14px;
   --rounding-chips: 10px;
   --nav-height: 40px;
+  --weight-classic-burger: 600;
 }
