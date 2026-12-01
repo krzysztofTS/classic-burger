@@ -1,11 +1,12 @@
 main > article {
   border: 2px solid var(--big-card-border-color);
   border-radius: var(--rounding-big-card);
-  padding: 10px;
+  padding: 15px;
   flex-grow: 2;
   margin-top: 20px;
   display: flex;
   flex-direction: column;
+  margin-inline: 10px;
 }
 
 main > article > div {
@@ -79,7 +80,7 @@ main > article > ul > li > span:last-child {
   color: var(--text-color);
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1440px) {
   main > article > ul > li > span,
   main > article > span {
     font-size: 0.9375rem;

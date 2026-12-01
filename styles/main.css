@@ -1,3 +1,9 @@
 main {
-    flex-basis: 100%;
+  flex-basis: 100%;
+}
+
+main > span {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-left: 10px;
 }
