@@ -1,0 +1,76 @@
+.more-burgers {
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.more-burgers > article {
+  flex-direction: row;
+  display: flex;
+  background-color: var(--small-card-backgound-color);
+  border-radius: var(--rounding-small-card);
+  padding: 8px;
+}
+
+.more-burgers > article > img {
+  width: 40%;
+  display: flex;
+}
+
+.more-burgers > article > div {
+  width: 60%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.more-burgers > article > div > div {
+  background-color: var(--counter-big-card);
+  width: 40%;
+  border-radius: var(--rounding-chips);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+}
+
+.more-burgers > article > div > div > button {
+  border: none;
+  background-color: transparent;
+}
+
+.more-burgers > article > div > div > button > span {
+  font-size: 1.875rem;
+  font-weight: bold;
+}
+
+.more-burgers > article > div > div > button:last-child > span {
+  color: var(--cart-text-color);
+}
+
+.more-burgers > article > div > span:nth-child(6) {
+  font-weight: 700;
+  margin-left: auto;
+  margin-right: 3px;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 1440px) {
+  .more-burgers > article > div > span:nth-child(6) {
+    font-size: 1.375rem;
+  }
+}
+
+.more-burgers > article > div > button {
+  border: none;
+  background-color: var(--cart-background-color);
+  border-radius: var(--rounding-buttons);
+}
+
+.more-burgers > article > div > button > img {
+  width: 30px;
+  height: 30px;
+}
