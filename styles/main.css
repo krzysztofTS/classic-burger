@@ -6,4 +6,6 @@ main > span {
   font-size: 2rem;
   font-weight: 600;
   margin-left: 10px;
+  display: flex;
+  margin-block: 20px;
 }

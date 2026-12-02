@@ -13,7 +13,8 @@
 }
 
 .more-burgers > article > img {
-  width: 40%;
+  width: 30%;
+  margin: 5%;
   display: flex;
 }
 
@@ -22,6 +23,16 @@
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+}
+
+.more-burgers > article > div > span:not(:first-child) {
+  color: var(--small-card-text-color);
+}
+
+.more-burgers > article > div > span:first-child {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-right: auto;
 }
 
 .more-burgers > article > div > div {
