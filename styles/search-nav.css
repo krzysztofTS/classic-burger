@@ -1,3 +1,7 @@
+body > hr {
+  display: none;
+}
+
 .search-nav {
   display: flex;
   flex-direction: row;
@@ -20,4 +24,32 @@
 
 .search-nav > button:last-child {
   background-color: white;
+}
+
+@media (min-width: 1440px) {
+  .search-nav {
+    flex-direction: column;
+    height: 100vh;
+    flex-grow: 2;
+    align-items: center;
+    gap: 35%;
+  }
+
+  body > hr {
+    display: block;
+    height: 100vh;
+    margin: 0;
+    margin-right: 3%;
+    border: none;
+    border-left: 2px solid var(--big-card-border-color);
+  }
+
+  .search-nav > button:nth-child(1) {
+    order: 2;
+  }
+
+  .search-nav > button:nth-child(2) {
+    order: 1;
+    margin-top: 60%;
+  }
 }
