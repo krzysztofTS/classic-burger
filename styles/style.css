@@ -7,6 +7,17 @@ main > article > div:last-child > button {
   align-items: center;
 }
 
+main > article > div > span,
+.more-burgers > article > div > span:nth-child(6),
+main > article > div > div span,
+.more-burgers > article > div > div span,
+button > span,
+ul > li > span {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
 body {
   overflow-x: clip;
   margin: 0;
@@ -15,6 +26,9 @@ body {
   flex-direction: row;
   flex-wrap: wrap;
   padding: 10px;
+  font-family: "Gelasio", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
 }
 
 html {
