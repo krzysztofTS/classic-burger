@@ -20,3 +20,27 @@
   flex-direction: column;
   align-items: center;
 }
+
+@media (min-width: 1440px) {
+  .subsites {
+    order: 1;
+    flex-basis: 0;
+    flex-grow: 8;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .subsites > a {
+    justify-content: center;
+  }
+
+  .subsites > a:nth-child(2) {
+    position: relative;
+  }
+
+  .subsites > a:nth-child(2) > span:first-child {
+    position: absolute;
+    top: 15%;
+  }
+}

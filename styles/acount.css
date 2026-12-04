@@ -29,3 +29,11 @@
 .acount > a:last-child > span {
   color: var(--singup-text-color);
 }
+
+@media (min-width: 1440px) {
+  .acount {
+    order: 2;
+    flex-grow: 10;
+    height: 100%;
+  }
+}

@@ -31,7 +31,8 @@ body {
   font-style: normal;
 }
 
-body > div {
+body > div,
+body > div > div {
   display: contents;
 }
 
@@ -51,8 +52,14 @@ html {
   }
 
   body > div {
-    display: inline;
+    display: flex;
+    flex-direction: column;
     flex-grow: 20;
+  }
+
+  body > div > div {
+    display: flex;
+    height: 10vh;
   }
 }
 
