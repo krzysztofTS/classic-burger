@@ -30,7 +30,7 @@ body > hr {
   .search-nav {
     flex-direction: column;
     height: 100vh;
-    flex-grow: 2;
+    flex-grow: 1;
     align-items: center;
     gap: 35%;
   }

@@ -75,12 +75,13 @@ html {
   body {
     padding: 0;
     padding-right: 2%;
+    flex-wrap: nowrap;
   }
 
   body > div {
     display: flex;
     flex-direction: column;
-    flex-grow: 20;
+    flex: 25 1 0;
   }
 
   body > div > div {

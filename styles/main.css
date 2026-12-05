@@ -1,5 +1,5 @@
 main {
-  flex-basis: 100%;
+  padding-inline: 10px;
 }
 
 main > span {
@@ -8,4 +8,15 @@ main > span {
   margin-left: 10px;
   display: flex;
   margin-block: 20px;
+}
+
+@media (min-width: 1440px) {
+  main {
+    display: flex;
+    flex-direction: row;
+  }
+
+  main > span {
+    display: none;
+  }
 }

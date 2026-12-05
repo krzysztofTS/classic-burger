@@ -6,7 +6,8 @@ main > article {
   margin-top: 20px;
   display: flex;
   flex-direction: column;
-  margin-inline: 10px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 main > article > div {
@@ -80,13 +81,6 @@ main > article > ul > li > span:last-child {
   color: var(--text-color);
 }
 
-@media (min-width: 1440px) {
-  main > article > ul > li > span,
-  main > article > span {
-    font-size: 0.9375rem;
-  }
-}
-
 main > article > div:last-child {
   display: flex;
   flex-wrap: wrap;
@@ -142,4 +136,15 @@ main > article > div:last-child > button > span {
 main > article > div:last-child > button > img {
   width: 30px;
   height: 30px;
+}
+
+@media (min-width: 1440px) {
+  main > article > ul > li > span,
+  main > article > span {
+    font-size: 0.9375rem;
+  }
+
+  main > article {
+    width: 20%;
+  }
 }
