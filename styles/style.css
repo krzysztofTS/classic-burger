@@ -40,29 +40,6 @@ html {
   font-size: 12.5px;
 }
 
-/* Desktop */
-@media (min-width: 1440px) {
-  html {
-    font-size: 16px;
-    /*overflow-y: hidden;*/
-  }
-
-  body {
-    padding: 0;
-  }
-
-  body > div {
-    display: flex;
-    flex-direction: column;
-    flex-grow: 20;
-  }
-
-  body > div > div {
-    display: flex;
-    height: 10vh;
-  }
-}
-
 :root {
   --text-color: #1a1a1a;
   --big-card-text-color: #5e5e5e;
@@ -80,11 +57,38 @@ html {
   --carrousel-not-active-color: #d4d4d4;
   --counter-small-card: #f2f2f2;
   --counter-big-card: #e9e9e9;
-  --acount-button-width: 80px;
+  --acount-button-width: 40%;
   --rounding-big-card: 28px;
   --rounding-small-card: 24px;
   --rounding-buttons: 14px;
   --rounding-chips: 10px;
-  --nav-height: 40px;
   --weight-classic-burger: 600;
+}
+
+/* Desktop */
+@media (min-width: 1440px) {
+  html {
+    font-size: 16px;
+    /*overflow-y: hidden;*/
+  }
+
+  body {
+    padding: 0;
+    padding-right: 2%;
+  }
+
+  body > div {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 20;
+  }
+
+  body > div > div {
+    display: flex;
+    height: 10vh;
+  }
+
+  :root {
+    --acount-button-width: 13%;
+  }
 }
