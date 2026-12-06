@@ -138,6 +138,10 @@ main > article > div:last-child > button > img {
   height: 30px;
 }
 
+main > article > div:last-child > button > hr {
+  display: none;
+}
+
 @media (min-width: 1440px) {
   main > article > ul > li > span,
   main > article > span {
@@ -146,5 +150,12 @@ main > article > div:last-child > button > img {
 
   main > article {
     width: 20%;
+    height: auto;
+    padding: 3%;
+  }
+
+  main > article > img {
+    width: 70%;
+    margin-inline: auto;
   }
 }
