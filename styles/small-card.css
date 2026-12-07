@@ -43,7 +43,7 @@
 }
 
 .more-burgers > article > div:last-child > div {
-  background-color: var(--counter-big-card);
+  background-color: var(--counter-small-card);
   width: 40%;
   border-radius: var(--rounding-chips);
   display: flex;
@@ -81,10 +81,10 @@
   border: none;
   background-color: var(--cart-background-color);
   border-radius: var(--rounding-buttons);
+  transition: 0.1s;
 }
 
 .more-burgers > article > div > button:active {
-  transition: 0.1s;
   background-color: var(--cart-background-color-active);
   transform: scale(1.02);
 }
@@ -112,17 +112,6 @@
     flex-direction: column;
     justify-content: space-between;
     padding: 30px;
-  }
-
-  .more-burgers > article > div > span:nth-child(6) {
-    font-weight: 700;
-    margin-left: auto;
-    margin-right: 3px;
-    font-size: 1.6rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--text-color);
   }
 
   .more-burgers > article > div > span:nth-child(5) {

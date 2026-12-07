@@ -52,7 +52,6 @@ main > article > img {
 
 main > article > span:nth-child(3) {
   color: var(--text-color);
-  font-weight: 600;
   font-size: 2.75rem;
 }
 
@@ -127,10 +126,10 @@ main > article > div:last-child > button {
   border-radius: var(--rounding-buttons);
   margin-top: 10px;
   height: 40px;
+  transition: 0.1s;
 }
 
 main > article > div:last-child > button:active {
-  transition: 0.1s;
   background-color: var(--cart-background-color-active);
   transform: scale(1.02);
 }
