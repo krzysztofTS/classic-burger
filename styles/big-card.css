@@ -154,8 +154,42 @@ main > article > div:last-child > button > hr {
     padding: 3%;
   }
 
+  main > article > div:first-child {
+    height: 8%;
+  }
+
+  main > article > div:first-child > div:last-child {
+    height: 100%;
+    width: auto;
+    aspect-ratio: 1 / 1;
+  }
+
   main > article > img {
     width: 70%;
     margin-inline: auto;
+  }
+
+  main > article > span {
+    margin-block: 3%;
+  }
+
+  main > article > div:last-child > button {
+    flex: 3;
+    width: 80%;
+    margin: 0;
+    margin-left: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  main > article > div:last-child > button > hr {
+    display: block;
+    width: 0;
+    height: 60%;
+    margin: 0;
+    border: 0;
+    border-left: 1px solid var(--cart-text-color);
   }
 }
