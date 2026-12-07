@@ -46,6 +46,7 @@ body > hr {
 
   .search-nav > button:nth-child(1) {
     order: 2;
+    padding: 6px;
   }
 
   .search-nav > button:nth-child(2) {

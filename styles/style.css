@@ -11,6 +11,7 @@ main > article > div > span,
 .more-burgers > article > div > span:nth-child(6),
 main > article > div > div span,
 .more-burgers > article > div > div span,
+.more-burgers > article > div span,
 button > span,
 ul > li > span {
   font-family: "Inter", sans-serif;

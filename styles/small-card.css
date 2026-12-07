@@ -42,7 +42,7 @@
   margin-right: auto;
 }
 
-.more-burgers > article > div > div {
+.more-burgers > article > div:last-child > div {
   background-color: var(--counter-big-card);
   width: 40%;
   border-radius: var(--rounding-chips);
@@ -66,7 +66,7 @@
   color: var(--cart-text-color);
 }
 
-.more-burgers > article > div > span:nth-child(6) {
+.more-burgers > article > div > span:nth-child(5) {
   font-weight: 700;
   margin-left: auto;
   margin-right: 3px;
@@ -105,15 +105,25 @@
     height: 47%;
     flex-direction: column;
     justify-content: space-between;
-    padding: 15px;
+    padding: 30px;
   }
 
   .more-burgers > article > div > span:nth-child(6) {
+    font-weight: 700;
+    margin-left: auto;
+    margin-right: 3px;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+  }
+
+  .more-burgers > article > div > span:nth-child(5) {
     font-size: 1.375rem;
   }
 
-  .more-burgers > article > div:nth-child(3) > span:nth-child(2),
-  .more-burgers > article > div:nth-child(3) > span:nth-child(3) {
+  .more-burgers > article > div:nth-child(3) > span:nth-child(2) {
     display: none;
   }
 
@@ -127,7 +137,7 @@
 
   .more-burgers > article > div:first-child > div:first-child {
     background-color: transparent;
-    width: 20%;
+    width: 30%;
   }
 
   .more-burgers > article > div:first-child > div > button {
@@ -152,10 +162,14 @@
     flex-direction: column;
     width: 50px;
     height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 
   .more-burgers > article > div:first-child > div:last-child > span {
     font-weight: bold;
+    font-size: 0.75rem;
   }
 
   .more-burgers > article > div:first-child > div:last-child > span:last-child {
@@ -164,9 +178,25 @@
 
   .more-burgers > article > img {
     width: 50%;
+    height: 30%;
+    margin-inline: auto;
   }
 
-  .more-burgers > article > div:last-child > span:nth-child(4) {
+  .more-burgers > article > div:last-child {
+    gap: 10px;
+  }
+
+  .more-burgers > article > div:last-child > span:first-child {
+    margin-inline: auto;
+    margin-bottom: 5%;
+  }
+
+  .more-burgers > article > div:last-child > span:nth-child(3) {
     text-align: center;
+    margin-bottom: 8%;
+  }
+
+  .more-burgers > article > div:last-child > div {
+    width: 30%;
   }
 }
