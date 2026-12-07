@@ -83,6 +83,12 @@
   border-radius: var(--rounding-buttons);
 }
 
+.more-burgers > article > div > button:active {
+  transition: 0.1s;
+  background-color: var(--cart-background-color-active);
+  transform: scale(1.02);
+}
+
 .more-burgers > article > div > button > img {
   width: 30px;
   height: 30px;

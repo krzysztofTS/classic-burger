@@ -32,6 +32,16 @@ body {
   font-style: normal;
 }
 
+button {
+  cursor: pointer;
+}
+
+button:hover,
+a:hover {
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
 body > div,
 body > div > div {
   display: contents;
@@ -53,6 +63,7 @@ html {
   --singup-background-color: #fdece7;
   --singup-text-color: #b4381a;
   --cart-background-color: #e3f1e7;
+  --cart-background-color-active: #acd4b8;
   --cart-text-color: #166534;
   --carrousel-active-color: #e8603c;
   --carrousel-not-active-color: #d4d4d4;

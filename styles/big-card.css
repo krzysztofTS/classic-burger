@@ -129,6 +129,12 @@ main > article > div:last-child > button {
   height: 40px;
 }
 
+main > article > div:last-child > button:active {
+  transition: 0.1s;
+  background-color: var(--cart-background-color-active);
+  transform: scale(1.02);
+}
+
 main > article > div:last-child > button > span {
   color: var(--cart-text-color);
 }
